@@ -2,11 +2,11 @@
 
 **A newsroom that runs itself.**
 
-Every weekday, an AI journalist named Lisa Radieschen reads the official
+From Monday to Friday, an AI journalist named Lisa Radieschen reads the official
 municipal gazette of Munich, picks out everything related to cycling and
 transport policy, comments on it with a clear point of view, and publishes the
 result — as a social post, as a narrated podcast episode, as a YouTube video,
-and on its own website. No editor in between. Since July 2025, every weekday.
+and on its own website. No editor in between. Since July 2025.
 
 📖 [Deutsche Version](README.md)
 
@@ -14,16 +14,18 @@ and on its own website. No editor in between. Since July 2025, every weekday.
 
 ## What happens automatically
 
-One document goes in, four formats come out — daily, unattended.
+One document goes in, four formats come out — Monday to Friday from 12:30,
+unattended. The steps run in sequence, not in parallel: each one starts only
+after the previous one has written its result.
 
-| Time | Step |
+| # | Step |
 | --- | --- |
-| Morning | The official gazette PDF is downloaded. It is often late, so the pipeline waits up to two hours and retries. |
-| Morning | Layout analysis and OCR turn the PDF into structured Markdown; a language model turns that into JSON with a summary, the relevant items, upcoming dates, and a ready-to-publish social post. |
-| Noon | A bot checks whether this issue has already been posted and publishes exactly once per issue to the Fediverse. |
-| Noon | The post is cleaned up, rewritten as a spoken script, voiced by two speakers, mixed with music and stingers, and published as an episode with chapter markers. |
-| Afternoon | The episode becomes a video with a static frame and the original audio, uploaded to YouTube. |
-| Continuously | RSS feed, podcast platforms, and the website follow automatically. |
+| 1 | **12:30** — The official gazette PDF is downloaded. It is often late, so the pipeline waits up to two hours and retries. |
+| 2 | **then** — Layout analysis and OCR turn the PDF into structured Markdown; a language model turns that into JSON with a summary, the relevant items, upcoming dates, and a ready-to-publish social post. |
+| 3 | **then** — A bot checks whether this issue has already been posted and publishes exactly once per issue to the Fediverse. |
+| 4 | **then** — The post is cleaned up, rewritten as a spoken script, voiced by two speakers, mixed with music and stingers, and published as an episode with chapter markers. |
+| 5 | **then** — The episode becomes a video with a static frame and the original audio, uploaded to YouTube. |
+| 6 | **then** — RSS feed, podcast platforms, and the website follow automatically. |
 
 Everything is repeatable: each step detects what is already done and only does
 the rest. An interrupted run resumes where it stopped instead of starting over.
@@ -124,7 +126,7 @@ stage can be run on its own and inspected with `--dry-run`.
 
 | | |
 | --- | --- |
-| In production | since July 2025, every weekday |
+| In production | since July 2025, Monday to Friday |
 | Fediverse posts | more than 460 |
 | Podcast episodes | 5 (since late November 2026), 3–4 minutes each |
 | Video episodes | 5, public on YouTube |

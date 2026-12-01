@@ -2,11 +2,11 @@
 
 **Eine Redaktion, die von selbst läuft.**
 
-Jeden Werktag liest eine KI-Journalistin namens Lisa Radieschen die
+Montags bis freitags liest eine KI-Journalistin namens Lisa Radieschen die
 Rathaus-Umschau der Stadt München, filtert alles zum Thema Radverkehr heraus,
 kommentiert es mit Haltung und veröffentlicht das Ergebnis — als Fediverse-Post,
 als gesprochene Podcast-Folge, als YouTube-Video und auf einer eigenen Website.
-Ohne Redaktion dazwischen. Seit Juli 2025, jeden Werktag.
+Ohne Redaktion dazwischen. Seit Juli 2025.
 
 📖 [English version](README_EN.md)
 
@@ -14,16 +14,18 @@ Ohne Redaktion dazwischen. Seit Juli 2025, jeden Werktag.
 
 ## Was hier automatisch passiert
 
-Ein Dokument kommt rein, vier Formate kommen raus — jeden Tag, ohne Eingriff.
+Ein Dokument kommt rein, vier Formate kommen raus — Mo–Fr ab 12:30, ohne
+Eingriff. Die Schritte laufen nacheinander, nicht parallel: Jeder beginnt erst,
+wenn der vorherige sein Ergebnis abgelegt hat.
 
-| Zeit | Schritt |
+| # | Schritt |
 | --- | --- |
-| Vormittag | Das offizielle PDF der Rathaus-Umschau wird geladen. Es erscheint oft verspätet, deshalb wartet die Pipeline bis zu zwei Stunden und versucht es erneut. |
-| Vormittag | Layout-Erkennung und OCR wandeln das PDF in strukturiertes Markdown; ein Sprachmodell macht daraus ein JSON mit Zusammenfassung, Meldungen, Terminen und einem fertigen Social-Media-Beitrag. |
-| Mittag | Ein Bot prüft, ob es für diese Ausgabe schon einen Post gibt, und veröffentlicht genau einmal pro Ausgabe im Fediverse. |
-| Mittag | Der Beitrag wird gesäubert, in eine Sprechfassung umgeschrieben, von zwei Stimmen gesprochen, mit Musik und Einspielern gemischt und als Folge mit Kapitelmarken veröffentlicht. |
-| Nachmittag | Aus der Folge entsteht ein Video mit Standbild und Originalton, das auf YouTube hochgeladen wird. |
-| laufend | RSS-Feed, Podcast-Plattformen und Website ziehen automatisch nach. |
+| 1 | **12:30** — Das offizielle PDF der Rathaus-Umschau wird geladen. Es erscheint oft verspätet, deshalb wartet die Pipeline bis zu zwei Stunden und versucht es erneut. |
+| 2 | **danach** — Layout-Erkennung und OCR wandeln das PDF in strukturiertes Markdown; ein Sprachmodell macht daraus ein JSON mit Zusammenfassung, Meldungen, Terminen und einem fertigen Social-Media-Beitrag. |
+| 3 | **danach** — Ein Bot prüft, ob es für diese Ausgabe schon einen Post gibt, und veröffentlicht genau einmal pro Ausgabe im Fediverse. |
+| 4 | **danach** — Der Beitrag wird gesäubert, in eine Sprechfassung umgeschrieben, von zwei Stimmen gesprochen, mit Musik und Einspielern gemischt und als Folge mit Kapitelmarken veröffentlicht. |
+| 5 | **danach** — Aus der Folge entsteht ein Video mit Standbild und Originalton, das auf YouTube hochgeladen wird. |
+| 6 | **danach** — RSS-Feed, Podcast-Plattformen und Website ziehen automatisch nach. |
 
 Alles ist wiederholbar: Jeder Schritt erkennt, was schon erledigt ist, und
 macht nur den Rest. Ein abgebrochener Lauf setzt dort fort, wo er aufgehört
@@ -128,7 +130,7 @@ als Datei, jede Stufe ist einzeln fahrbar und mit `--dry-run` prüfbar.
 
 | | |
 | --- | --- |
-| Dauerbetrieb | seit Juli 2025, werktäglich |
+| Dauerbetrieb | seit Juli 2025, Mo–Fr |
 | Beiträge im Fediverse | über 460 |
 | Podcast-Folgen | 5 (Start Ende November 2026), je 3–4 Minuten |
 | Video-Folgen | 5, öffentlich auf YouTube |
