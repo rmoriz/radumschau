@@ -84,9 +84,8 @@ the previous block's output, not on its code.
 | **radumschau.de** | The website: one static file, subscribe links, episode list, infrastructure page. |
 | **Operations** | Infrastructure as code: containers, scheduled runs, reverse proxy, TLS, deployment. |
 
-Plus two projects beyond these six: **radlschau** places Lisa's posts next to
-those of Munich's cycling reporting service — same source, different surface.
-And this overview itself.
+Plus this overview, which ties it all together — not a block in the chain
+itself.
 
 All projects are licensed under **AGPL-3.0**. The source code is currently not
 public; access and reuse are arranged per project.

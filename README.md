@@ -86,9 +86,8 @@ hängt nur am Ergebnis des vorherigen, nicht an dessen Code.
 | **radumschau.de** | Die Website: eine statische Datei, Abo-Links, Folgenliste, Infrastruktur-Unterseite. |
 | **Betrieb** | Infrastruktur als Code: Container, geplante Läufe, Reverse Proxy, TLS, Deployment. |
 
-Dazu zwei Projekte außerhalb dieser sechs: **radlschau** stellt Lisas Beiträge
-neben denen der Meldeplattform Radverkehr — dieselbe Quelle, andere Oberfläche.
-Und diese Übersicht selbst.
+Dazu diese Übersicht, die als Einstiegspunkt alles zusammenfasst — selbst kein
+Baustein der Kette.
 
 Alle Projekte stehen unter **AGPL-3.0**. Der Quellcode ist derzeit nicht
 öffentlich; Einsicht und Weitergabe regeln wir projektbezogen.
